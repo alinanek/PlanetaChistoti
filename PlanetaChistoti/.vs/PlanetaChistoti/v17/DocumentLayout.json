@@ -1,0 +1,351 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0A8C3E66-6742-4120-A40D-2D04E17AA661}|UnitTestProject\\UnitTestProject.csproj|h:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\planetachistoti\\unittestproject\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A8C3E66-6742-4120-A40D-2D04E17AA661}|UnitTestProject\\UnitTestProject.csproj|solutionrelative:unittestproject\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2533CB3-AA28-4A8A-9C10-B005A44114F4}|PlanetaChistoti\\PlanetaChistoti.csproj|h:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\planetachistoti\\planetachistoti\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2533CB3-AA28-4A8A-9C10-B005A44114F4}|PlanetaChistoti\\PlanetaChistoti.csproj|solutionrelative:planetachistoti\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2533CB3-AA28-4A8A-9C10-B005A44114F4}|PlanetaChistoti\\PlanetaChistoti.csproj|H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\planetachistoti\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2533CB3-AA28-4A8A-9C10-B005A44114F4}|PlanetaChistoti\\PlanetaChistoti.csproj|solutionrelative:planetachistoti\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2533CB3-AA28-4A8A-9C10-B005A44114F4}|PlanetaChistoti\\PlanetaChistoti.csproj|H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\planetachistoti\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2533CB3-AA28-4A8A-9C10-B005A44114F4}|PlanetaChistoti\\PlanetaChistoti.csproj|solutionrelative:planetachistoti\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2533CB3-AA28-4A8A-9C10-B005A44114F4}|PlanetaChistoti\\PlanetaChistoti.csproj|h:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\planetachistoti\\planetachistoti\\deleteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2533CB3-AA28-4A8A-9C10-B005A44114F4}|PlanetaChistoti\\PlanetaChistoti.csproj|solutionrelative:planetachistoti\\deleteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2533CB3-AA28-4A8A-9C10-B005A44114F4}|PlanetaChistoti\\PlanetaChistoti.csproj|h:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\planetachistoti\\planetachistoti\\orderscreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2533CB3-AA28-4A8A-9C10-B005A44114F4}|PlanetaChistoti\\PlanetaChistoti.csproj|solutionrelative:planetachistoti\\orderscreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2533CB3-AA28-4A8A-9C10-B005A44114F4}|PlanetaChistoti\\PlanetaChistoti.csproj|H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\planetachistoti\\orderscreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2533CB3-AA28-4A8A-9C10-B005A44114F4}|PlanetaChistoti\\PlanetaChistoti.csproj|solutionrelative:planetachistoti\\orderscreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2533CB3-AA28-4A8A-9C10-B005A44114F4}|PlanetaChistoti\\PlanetaChistoti.csproj|h:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\planetachistoti\\planetachistoti\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2533CB3-AA28-4A8A-9C10-B005A44114F4}|PlanetaChistoti\\PlanetaChistoti.csproj|solutionrelative:planetachistoti\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2533CB3-AA28-4A8A-9C10-B005A44114F4}|PlanetaChistoti\\PlanetaChistoti.csproj|H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\planetachistoti\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2533CB3-AA28-4A8A-9C10-B005A44114F4}|PlanetaChistoti\\PlanetaChistoti.csproj|solutionrelative:planetachistoti\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2533CB3-AA28-4A8A-9C10-B005A44114F4}|PlanetaChistoti\\PlanetaChistoti.csproj|H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\planetachistoti\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2533CB3-AA28-4A8A-9C10-B005A44114F4}|PlanetaChistoti\\PlanetaChistoti.csproj|solutionrelative:planetachistoti\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2533CB3-AA28-4A8A-9C10-B005A44114F4}|PlanetaChistoti\\PlanetaChistoti.csproj|H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\planetachistoti\\matsercreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2533CB3-AA28-4A8A-9C10-B005A44114F4}|PlanetaChistoti\\PlanetaChistoti.csproj|solutionrelative:planetachistoti\\matsercreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2533CB3-AA28-4A8A-9C10-B005A44114F4}|PlanetaChistoti\\PlanetaChistoti.csproj|H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\planetachistoti\\staffcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2533CB3-AA28-4A8A-9C10-B005A44114F4}|PlanetaChistoti\\PlanetaChistoti.csproj|solutionrelative:planetachistoti\\staffcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2533CB3-AA28-4A8A-9C10-B005A44114F4}|PlanetaChistoti\\PlanetaChistoti.csproj|H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\planetachistoti\\sercreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2533CB3-AA28-4A8A-9C10-B005A44114F4}|PlanetaChistoti\\PlanetaChistoti.csproj|solutionrelative:planetachistoti\\sercreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2533CB3-AA28-4A8A-9C10-B005A44114F4}|PlanetaChistoti\\PlanetaChistoti.csproj|H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\planetachistoti\\partnerhistoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2533CB3-AA28-4A8A-9C10-B005A44114F4}|PlanetaChistoti\\PlanetaChistoti.csproj|solutionrelative:planetachistoti\\partnerhistoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2533CB3-AA28-4A8A-9C10-B005A44114F4}|PlanetaChistoti\\PlanetaChistoti.csproj|H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\planetachistoti\\partcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2533CB3-AA28-4A8A-9C10-B005A44114F4}|PlanetaChistoti\\PlanetaChistoti.csproj|solutionrelative:planetachistoti\\partcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2533CB3-AA28-4A8A-9C10-B005A44114F4}|PlanetaChistoti\\PlanetaChistoti.csproj|H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\planetachistoti\\orddetcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2533CB3-AA28-4A8A-9C10-B005A44114F4}|PlanetaChistoti\\PlanetaChistoti.csproj|solutionrelative:planetachistoti\\orddetcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2533CB3-AA28-4A8A-9C10-B005A44114F4}|PlanetaChistoti\\PlanetaChistoti.csproj|H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\planetachistoti\\matcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2533CB3-AA28-4A8A-9C10-B005A44114F4}|PlanetaChistoti\\PlanetaChistoti.csproj|solutionrelative:planetachistoti\\matcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2533CB3-AA28-4A8A-9C10-B005A44114F4}|PlanetaChistoti\\PlanetaChistoti.csproj|H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\planetachistoti\\partnerhistoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2533CB3-AA28-4A8A-9C10-B005A44114F4}|PlanetaChistoti\\PlanetaChistoti.csproj|solutionrelative:planetachistoti\\partnerhistoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2533CB3-AA28-4A8A-9C10-B005A44114F4}|PlanetaChistoti\\PlanetaChistoti.csproj|H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\planetachistoti\\matsercreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2533CB3-AA28-4A8A-9C10-B005A44114F4}|PlanetaChistoti\\PlanetaChistoti.csproj|solutionrelative:planetachistoti\\matsercreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2533CB3-AA28-4A8A-9C10-B005A44114F4}|PlanetaChistoti\\PlanetaChistoti.csproj|H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\planetachistoti\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2533CB3-AA28-4A8A-9C10-B005A44114F4}|PlanetaChistoti\\PlanetaChistoti.csproj|solutionrelative:planetachistoti\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\PlanetaChistoti\\MainForm.cs",
+              "RelativeDocumentMoniker": "PlanetaChistoti\\MainForm.cs",
+              "ToolTip": "H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\PlanetaChistoti\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "PlanetaChistoti\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T09:15:22.078Z",
+              "IsPinned": true,
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DeleteService.cs",
+              "DocumentMoniker": "H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\PlanetaChistoti\\DeleteService.cs",
+              "RelativeDocumentMoniker": "PlanetaChistoti\\DeleteService.cs",
+              "ToolTip": "H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\PlanetaChistoti\\DeleteService.cs",
+              "RelativeToolTip": "PlanetaChistoti\\DeleteService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T07:17:03.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\PlanetaChistoti\\MainForm.cs",
+              "RelativeDocumentMoniker": "PlanetaChistoti\\MainForm.cs",
+              "ToolTip": "H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\PlanetaChistoti\\MainForm.cs",
+              "RelativeToolTip": "PlanetaChistoti\\MainForm.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADcBAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T06:21:46.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RoleService.cs",
+              "DocumentMoniker": "H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\PlanetaChistoti\\RoleService.cs",
+              "RelativeDocumentMoniker": "PlanetaChistoti\\RoleService.cs",
+              "ToolTip": "H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\PlanetaChistoti\\RoleService.cs",
+              "RelativeToolTip": "PlanetaChistoti\\RoleService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T07:12:32.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\UnitTestProject\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "UnitTestProject\\UnitTest1.cs",
+              "ToolTip": "H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\UnitTestProject\\UnitTest1.cs",
+              "RelativeToolTip": "UnitTestProject\\UnitTest1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T06:39:18.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ordersCreate.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\PlanetaChistoti\\ordersCreate.cs",
+              "RelativeDocumentMoniker": "PlanetaChistoti\\ordersCreate.cs",
+              "ToolTip": "H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\PlanetaChistoti\\ordersCreate.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "PlanetaChistoti\\ordersCreate.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T08:35:58.782Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\PlanetaChistoti\\OrderService.cs",
+              "RelativeDocumentMoniker": "PlanetaChistoti\\OrderService.cs",
+              "ToolTip": "H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\PlanetaChistoti\\OrderService.cs",
+              "RelativeToolTip": "PlanetaChistoti\\OrderService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T07:14:21.362Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ordersCreate.cs",
+              "DocumentMoniker": "H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\PlanetaChistoti\\ordersCreate.cs",
+              "RelativeDocumentMoniker": "PlanetaChistoti\\ordersCreate.cs",
+              "ToolTip": "H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\PlanetaChistoti\\ordersCreate.cs",
+              "RelativeToolTip": "PlanetaChistoti\\ordersCreate.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAB9AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T06:26:34.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\PlanetaChistoti\\LoginForm.cs",
+              "RelativeDocumentMoniker": "PlanetaChistoti\\LoginForm.cs",
+              "ToolTip": "H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\PlanetaChistoti\\LoginForm.cs",
+              "RelativeToolTip": "PlanetaChistoti\\LoginForm.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAQwBYAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T08:22:22.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\PlanetaChistoti\\LoginForm.cs",
+              "RelativeDocumentMoniker": "PlanetaChistoti\\LoginForm.cs",
+              "ToolTip": "H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\PlanetaChistoti\\LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "PlanetaChistoti\\LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T08:22:20.398Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "matSerCreate.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\PlanetaChistoti\\matSerCreate.cs",
+              "RelativeDocumentMoniker": "PlanetaChistoti\\matSerCreate.cs",
+              "ToolTip": "H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\PlanetaChistoti\\matSerCreate.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "PlanetaChistoti\\matSerCreate.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T06:37:57.738Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "partCreate.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\PlanetaChistoti\\partCreate.cs",
+              "RelativeDocumentMoniker": "PlanetaChistoti\\partCreate.cs",
+              "ToolTip": "H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\PlanetaChistoti\\partCreate.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "PlanetaChistoti\\partCreate.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T09:24:13.416Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "serCreate.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\PlanetaChistoti\\serCreate.cs",
+              "RelativeDocumentMoniker": "PlanetaChistoti\\serCreate.cs",
+              "ToolTip": "H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\PlanetaChistoti\\serCreate.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "PlanetaChistoti\\serCreate.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T09:24:24.542Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "matCreate.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\PlanetaChistoti\\matCreate.cs",
+              "RelativeDocumentMoniker": "PlanetaChistoti\\matCreate.cs",
+              "ToolTip": "H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\PlanetaChistoti\\matCreate.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "PlanetaChistoti\\matCreate.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T08:35:49.451Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "staffCreate.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\PlanetaChistoti\\staffCreate.cs",
+              "RelativeDocumentMoniker": "PlanetaChistoti\\staffCreate.cs",
+              "ToolTip": "H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\PlanetaChistoti\\staffCreate.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "PlanetaChistoti\\staffCreate.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T09:24:29.993Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ordDetCreate.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\PlanetaChistoti\\ordDetCreate.cs",
+              "RelativeDocumentMoniker": "PlanetaChistoti\\ordDetCreate.cs",
+              "ToolTip": "H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\PlanetaChistoti\\ordDetCreate.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "PlanetaChistoti\\ordDetCreate.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T08:36:27.766Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PartnerHistoryForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\PlanetaChistoti\\PartnerHistoryForm.cs",
+              "RelativeDocumentMoniker": "PlanetaChistoti\\PartnerHistoryForm.cs",
+              "ToolTip": "H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\PlanetaChistoti\\PartnerHistoryForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "PlanetaChistoti\\PartnerHistoryForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T07:44:58.354Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PartnerHistoryForm.cs",
+              "DocumentMoniker": "H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\PlanetaChistoti\\PartnerHistoryForm.cs",
+              "RelativeDocumentMoniker": "PlanetaChistoti\\PartnerHistoryForm.cs",
+              "ToolTip": "H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\PlanetaChistoti\\PartnerHistoryForm.cs",
+              "RelativeToolTip": "PlanetaChistoti\\PartnerHistoryForm.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T07:46:32.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "matSerCreate.cs",
+              "DocumentMoniker": "H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\PlanetaChistoti\\matSerCreate.cs",
+              "RelativeDocumentMoniker": "PlanetaChistoti\\matSerCreate.cs",
+              "ToolTip": "H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\PlanetaChistoti\\matSerCreate.cs",
+              "RelativeToolTip": "PlanetaChistoti\\matSerCreate.cs",
+              "ViewState": "AQIAABsAAAAAAAAAAAAAwCoAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T08:25:18.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\PlanetaChistoti\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "PlanetaChistoti\\MainForm.Designer.cs",
+              "ToolTip": "H:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\PlanetaChistoti\\PlanetaChistoti\\MainForm.Designer.cs",
+              "RelativeToolTip": "PlanetaChistoti\\MainForm.Designer.cs",
+              "ViewState": "AQIAAPgEAAAAAAAAAAAmwAMFAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T07:09:09.146Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
